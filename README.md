@@ -62,4 +62,4 @@ Es un portal independiente. No emite alertas ni tiene relación con la NOAA o el
 
 ---
 
-Hecho por [William Huertas](https://github.com/William120399). Este repositorio es solo la presentación del proyecto. Las capturas son del 27 de diciembre de 2026, así que las cifras del sitio ya pueden ser otras.
+Este repositorio es solo la presentación del proyecto. Las capturas son del 27 de diciembre de 2026, así que las cifras del sitio ya pueden ser otras.
